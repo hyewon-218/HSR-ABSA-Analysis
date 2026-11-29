@@ -75,3 +75,9 @@ No human ground truth was constructed; the validation files in `validation/` are
 ## Removal of verbatim evidence excerpts (November 2026)
 
 At the request of the journal regarding the use of TripAdvisor content, the verbatim evidence excerpts (`*_evidence` columns, the `te`/`me` columns of `validation/annotator_pairs.csv` and `validation/reference.csv`, and the corresponding fields in `validation/adjudication.json`) were removed from all public files. Labels, scores, confidence values, metadata, aggregated word counts, and code are unchanged. The excerpts and review texts are available to editors and reviewers for verification on request to the corresponding author. Scripts that read the excerpts (e.g., `analysis/05_empathy_price_terms.py`) cannot be re-run from the public files; their outputs remain in `results/`.
+
+## Update (November 2026)
+
+- `prompt/SAP_prompt_v1.txt`: the output example now uses researcher-synthesized evidence strings; the original example, taken from a review, is not reproduced.
+- `data/review_metadata.csv`: the date of writing is given at month resolution (YYYY-MM) to reduce the possibility of linking records to individual reviews.
+- The reviews were publicly posted on an international online travel review platform (Tripadvisor). The underlying review texts cannot be redistributed under the platform's Terms of Use; no raw review text, verbatim excerpt, or personally identifiable information is included in this repository. This repository implies no affiliation with or endorsement by Tripadvisor.
